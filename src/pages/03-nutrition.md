@@ -1,5 +1,6 @@
 ---
 title: food
+draft: true
 alias:
   - food
   - diet
@@ -7,4 +8,4 @@ unlisted: true
 icon: lucide/carrot
 ---
 enc:v1:
-kp1R3g/xo7XiDa7IQ6f+x4a43nMPw4K8WND5L1yxWmRCHQjOp4Id1xfwaO8=
+jYp9TGdHpDWsFJVzGzqjbDzuxn1AZoyLve5BxAlD0llij/UmsTQyTpbt73k=
